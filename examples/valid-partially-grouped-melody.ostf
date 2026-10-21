@@ -1,0 +1,95 @@
+{
+  "format": "OSTF",
+  "version": "2.0.0",
+  "ppq": 960,
+  "song": {
+    "title": "Rain Sketch",
+    "artist": "",
+    "key": "Am"
+  },
+  "timeline": {
+    "sections": [
+      {
+        "id": "s1",
+        "name": "Verse 1",
+        "start": 0,
+        "duration": 7680
+      }
+    ],
+    "meterChanges": [
+      {
+        "at": 0,
+        "numerator": 4,
+        "denominator": 4
+      }
+    ],
+    "tempoChanges": [
+      {
+        "at": 0,
+        "bpm": 92
+      }
+    ]
+  },
+  "harmony": [],
+  "melodies": [
+    {
+      "id": "m1",
+      "name": "Main Vocal",
+      "role": "vocal-main",
+      "notes": [
+        {
+          "id": "n1",
+          "start": 0,
+          "duration": 960,
+          "pitch": 69
+        },
+        {
+          "id": "n2",
+          "start": 960,
+          "duration": 960,
+          "pitch": 71
+        },
+        {
+          "id": "n3",
+          "start": 1920,
+          "duration": 960,
+          "pitch": 72
+        },
+        {
+          "id": "n4",
+          "start": 2880,
+          "duration": 1440,
+          "pitch": 69
+        },
+        {
+          "id": "n5",
+          "start": 4320,
+          "duration": 480,
+          "pitch": 67
+        },
+        {
+          "id": "n6",
+          "start": 4800,
+          "duration": 960,
+          "pitch": 65
+        }
+      ],
+      "clips": [
+        {
+          "id": "cl1",
+          "start": 0,
+          "duration": 1920,
+          "noteIds": [
+            "n1"
+          ]
+        }
+      ]
+    }
+  ],
+  "lyrics": {
+    "documents": [],
+    "phrases": [],
+    "units": [],
+    "alignments": []
+  }
+}

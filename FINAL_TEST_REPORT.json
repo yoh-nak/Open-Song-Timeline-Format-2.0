@@ -1,0 +1,16 @@
+{
+  "release_version": "2.0.0",
+  "python": {
+    "passed": true,
+    "output": "PASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/harmony-only.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/lyrics-only.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/melody-only.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/structure-only.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/unknown-extensions.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/valid-partially-grouped-melody.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/valid-vocal-display-separation.ostf\n",
+    "stderr": ""
+  },
+  "node": {
+    "passed": true,
+    "output": "PASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/harmony-only.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/lyrics-only.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/melody-only.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/structure-only.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/unknown-extensions.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/valid-partially-grouped-melody.ostf\nPASS /mnt/data/OSTF_2.0_v2.0.0_Release_Ready/examples/valid-vocal-display-separation.ostf\n",
+    "stderr": ""
+  },
+  "sample_count": 7,
+  "license_approved": false,
+  "github_published": false
+}

@@ -1,0 +1,237 @@
+{
+  "format": "OSTF",
+  "version": "2.0.0",
+  "ppq": 960,
+  "song": {
+    "title": "Rain Sketch",
+    "artist": "",
+    "key": "Am"
+  },
+  "timeline": {
+    "sections": [
+      {
+        "id": "s1",
+        "name": "Verse 1",
+        "start": 0,
+        "duration": 7680
+      }
+    ],
+    "meterChanges": [
+      {
+        "at": 0,
+        "numerator": 4,
+        "denominator": 4
+      },
+      {
+        "at": 3840,
+        "numerator": 3,
+        "denominator": 4
+      }
+    ],
+    "tempoChanges": [
+      {
+        "at": 0,
+        "bpm": 92
+      }
+    ]
+  },
+  "harmony": [
+    {
+      "id": "c1",
+      "start": 0,
+      "duration": 3840,
+      "symbol": "Am",
+      "noteProfile": [
+        57,
+        60,
+        64
+      ]
+    },
+    {
+      "id": "c2",
+      "start": 3840,
+      "duration": 3840,
+      "symbol": "F",
+      "noteProfile": [
+        53,
+        57,
+        60
+      ]
+    }
+  ],
+  "melodies": [
+    {
+      "id": "m1",
+      "name": "Main Vocal",
+      "role": "vocal-main",
+      "notes": [
+        {
+          "id": "n1",
+          "start": 0,
+          "duration": 960,
+          "pitch": 69
+        },
+        {
+          "id": "n2",
+          "start": 960,
+          "duration": 960,
+          "pitch": 71
+        },
+        {
+          "id": "n3",
+          "start": 1920,
+          "duration": 960,
+          "pitch": 72
+        },
+        {
+          "id": "n4",
+          "start": 2880,
+          "duration": 1440,
+          "pitch": 69
+        },
+        {
+          "id": "n5",
+          "start": 4320,
+          "duration": 480,
+          "pitch": 67
+        },
+        {
+          "id": "n6",
+          "start": 4800,
+          "duration": 960,
+          "pitch": 65
+        }
+      ]
+    }
+  ],
+  "lyrics": {
+    "documents": [
+      {
+        "id": "d1",
+        "text": "雨が降る\n君を想う"
+      },
+      {
+        "id": "unicode-doc",
+        "text": "雨が降る / مرحبا / 안녕 / नमस्ते"
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p1",
+        "documentId": "d1",
+        "startOffset": 0,
+        "endOffset": 4,
+        "start": 0,
+        "duration": 4320
+      },
+      {
+        "id": "p2",
+        "documentId": "d1",
+        "startOffset": 5,
+        "endOffset": 9,
+        "start": 4320,
+        "duration": 3360
+      }
+    ],
+    "units": [
+      {
+        "id": "u1",
+        "phraseId": "p1",
+        "startOffset": 0,
+        "endOffset": 1,
+        "text": "雨",
+        "reading": "あめ"
+      },
+      {
+        "id": "u2",
+        "phraseId": "p1",
+        "startOffset": 1,
+        "endOffset": 2,
+        "text": "が",
+        "reading": "が"
+      },
+      {
+        "id": "u3",
+        "phraseId": "p1",
+        "startOffset": 2,
+        "endOffset": 3,
+        "text": "降",
+        "reading": "ふ"
+      },
+      {
+        "id": "u4",
+        "phraseId": "p1",
+        "startOffset": 3,
+        "endOffset": 4,
+        "text": "る",
+        "reading": "る"
+      },
+      {
+        "id": "u5",
+        "phraseId": "p2",
+        "startOffset": 5,
+        "endOffset": 6,
+        "text": "君",
+        "reading": "きみ"
+      }
+    ],
+    "alignments": [
+      {
+        "id": "a1",
+        "unitId": "u1",
+        "noteIds": [
+          "n1",
+          "n2"
+        ]
+      },
+      {
+        "id": "a2",
+        "unitId": "u2",
+        "noteIds": [
+          "n3"
+        ]
+      },
+      {
+        "id": "a3",
+        "unitId": "u3",
+        "noteIds": [
+          "n4"
+        ]
+      },
+      {
+        "id": "a4",
+        "unitId": "u5",
+        "noteIds": [
+          "n5",
+          "n6"
+        ]
+      }
+    ],
+    "vocalUnits": [
+      {
+        "id": "v1",
+        "unitId": "u1",
+        "language": "en-US",
+        "syllables": [
+          "rain"
+        ],
+        "vocalText": "rain",
+        "segmentation": "syllable",
+        "assignments": [
+          {
+            "index": 0,
+            "noteIds": [
+              "n1",
+              "n2"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "extensions": {
+    "vendor.test": {
+      "unicode": "é🏳️‍🌈"
+    }
+  }
+}

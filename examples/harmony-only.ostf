@@ -1,0 +1,64 @@
+{
+  "format": "OSTF",
+  "version": "2.0.0",
+  "ppq": 960,
+  "song": {
+    "title": "Rain Sketch",
+    "artist": "",
+    "key": "Am"
+  },
+  "timeline": {
+    "sections": [
+      {
+        "id": "s1",
+        "name": "Verse 1",
+        "start": 0,
+        "duration": 7680
+      }
+    ],
+    "meterChanges": [
+      {
+        "at": 0,
+        "numerator": 4,
+        "denominator": 4
+      }
+    ],
+    "tempoChanges": [
+      {
+        "at": 0,
+        "bpm": 92
+      }
+    ]
+  },
+  "harmony": [
+    {
+      "id": "c1",
+      "start": 0,
+      "duration": 3840,
+      "symbol": "Am",
+      "noteProfile": [
+        57,
+        60,
+        64
+      ]
+    },
+    {
+      "id": "c2",
+      "start": 3840,
+      "duration": 3840,
+      "symbol": "F",
+      "noteProfile": [
+        53,
+        57,
+        60
+      ]
+    }
+  ],
+  "melodies": [],
+  "lyrics": {
+    "documents": [],
+    "phrases": [],
+    "units": [],
+    "alignments": []
+  }
+}

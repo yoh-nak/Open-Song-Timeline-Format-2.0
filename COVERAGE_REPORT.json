@@ -1,0 +1,9 @@
+{
+  "standard_version": "2.0.0",
+  "schema_field_count": 74,
+  "schema_fields_covered": 74,
+  "missing_fields": [],
+  "examples_total": 17,
+  "generated_valid": 15,
+  "generated_rejected": {}
+}

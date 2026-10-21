@@ -1,0 +1,9 @@
+{
+  "source": "OSTF_2.0_Draft_v0.125.zip",
+  "schema": "schema/ostf-2.0.schema.json",
+  "examples_checked": 7,
+  "examples_schema_passed": 7,
+  "semantic_tests": "not rerun for this package",
+  "legacy_1x_originals": "not verified",
+  "m4l_roundtrip": "not tested"
+}

@@ -1,0 +1,104 @@
+{
+  "format": "OSTF",
+  "version": "2.0.0",
+  "ppq": 960,
+  "song": {
+    "title": "Rain Sketch",
+    "artist": "",
+    "key": "Am"
+  },
+  "timeline": {
+    "sections": [
+      {
+        "id": "s1",
+        "name": "Verse 1",
+        "start": 0,
+        "duration": 7680
+      }
+    ],
+    "meterChanges": [
+      {
+        "at": 0,
+        "numerator": 4,
+        "denominator": 4
+      }
+    ],
+    "tempoChanges": [
+      {
+        "at": 0,
+        "bpm": 92
+      }
+    ]
+  },
+  "harmony": [],
+  "melodies": [],
+  "lyrics": {
+    "documents": [
+      {
+        "id": "d1",
+        "text": "雨が降る\n君を想う"
+      }
+    ],
+    "phrases": [
+      {
+        "id": "p1",
+        "documentId": "d1",
+        "startOffset": 0,
+        "endOffset": 4,
+        "start": 0,
+        "duration": 4320
+      },
+      {
+        "id": "p2",
+        "documentId": "d1",
+        "startOffset": 5,
+        "endOffset": 9,
+        "start": 4320,
+        "duration": 3360
+      }
+    ],
+    "units": [
+      {
+        "id": "u1",
+        "phraseId": "p1",
+        "startOffset": 0,
+        "endOffset": 1,
+        "text": "雨",
+        "reading": "あめ"
+      },
+      {
+        "id": "u2",
+        "phraseId": "p1",
+        "startOffset": 1,
+        "endOffset": 2,
+        "text": "が",
+        "reading": "が"
+      },
+      {
+        "id": "u3",
+        "phraseId": "p1",
+        "startOffset": 2,
+        "endOffset": 3,
+        "text": "降",
+        "reading": "ふ"
+      },
+      {
+        "id": "u4",
+        "phraseId": "p1",
+        "startOffset": 3,
+        "endOffset": 4,
+        "text": "る",
+        "reading": "る"
+      },
+      {
+        "id": "u5",
+        "phraseId": "p2",
+        "startOffset": 5,
+        "endOffset": 6,
+        "text": "君",
+        "reading": "きみ"
+      }
+    ],
+    "alignments": []
+  }
+}
