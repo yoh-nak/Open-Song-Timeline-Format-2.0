@@ -1,5 +1,24 @@
 # Open Song Timeline Format (OSTF) 2.0.0
 
+> [!IMPORTANT]
+> **The current OSTF specification and SDK documentation have moved.**
+>
+> The [official Open Song Timeline Format repository](https://github.com/yoh-nak/Open-Song-Timeline-Format) is the permanent home for OSTF 6.0 and later. The specification, schemas, SDKs, developer documentation, and examples will continue to be maintained together there. Future specification and SDK releases will also be published in that repository.
+>
+> - [Find the current OSTF specification](https://github.com/yoh-nak/Open-Song-Timeline-Format#specification-and-demo-songs)
+> - [Explore the OSTF SDK and developer documentation](https://github.com/yoh-nak/Open-Song-Timeline-Format#specification-and-developer-resources)
+> - [Browse official specification and SDK releases](https://github.com/yoh-nak/Open-Song-Timeline-Format/releases)
+>
+> This page remains available as a historical reference for **OSTF 2.0.0**, including its specification, schema, examples, and native validators.
+
+## ☕ Support OSTF on Buy Me a Coffee
+
+**[Buy me a coffee to support OSTF development](https://buymeacoffee.com/yohsukenak)**
+
+If you use OSTF to share song structures, exchange musical data between applications, or build your own music tools, consider supporting its independent development. Your contribution helps fund ongoing work on the open specification, SDKs, illustrated guides, and runnable examples.
+
+## About OSTF 2.0.0
+
 This archive contains the OSTF 2.0.0 standard publication baseline, normative schema, examples, and Python/Node.js **native 2.0.0** semantic validators. The normative files and validators are distributed with the dual licensing described in `LICENSE.md`.
 
 - `SPECIFICATION.md`: publication-baseline definition and limitations
